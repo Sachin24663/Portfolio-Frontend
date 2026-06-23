@@ -1,0 +1,45 @@
+/* Import fonts */
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&family=Inter:wght@400;500;600&display=swap');
+ 
+/* Cursor blink animation — add this to your global CSS */
+@keyframes blink {
+  0%, 100% { opacity: 1; }
+  50%       { opacity: 0; }
+}
+ 
+/* Smooth scrolling for the whole page */
+html {
+  scroll-behavior: smooth;
+}
+ 
+/* Nav link hover color */
+nav button:hover {
+  color: #00d4ff !important;
+}
+ 
+/* Contact item hover */
+a.contact-item:hover {
+  border-color: #00d4ff44 !important;
+  color: #e2e8f0 !important;
+}
+ 
+/* Button hover states */
+button:hover {
+  opacity: 0.88;
+}
+ 
+/* Mobile responsive */
+@media (max-width: 700px) {
+  .hero        { padding: 0 1.5rem !important; }
+  section      { padding: 3.5rem 1.5rem !important; }
+  nav          { padding: 1rem 1.5rem !important; }
+ 
+  /* Stack grids vertically */
+  .about-grid,
+  .skills-grid,
+  .projects-grid,
+  .contact-grid {
+    grid-template-columns: 1fr !important;
+  }
+}
+ 
